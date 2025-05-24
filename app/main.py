@@ -9,8 +9,7 @@ from app.api.user import router as user_router
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="Auth Service",
-    description="Микросервис аутентификации на FastAPI",
+    title="User Service",
     version="1.0.0",
 )
 
@@ -18,7 +17,7 @@ app.add_middleware(JWTMiddleware)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"], 
+    allow_origins=["http://localhost:8080"], 
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
