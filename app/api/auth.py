@@ -4,7 +4,7 @@ from ..db.database import SessionLocal
 from ..services.auth_service import AuthService
 from ..schemas.user import UserCreate, UserLogin, AuthResponse
 from ..services.jwt_service import JWTService
-from ..dependencies import get_db, get_auth_service
+from ..dependencies import get_auth_service
 
 class AuthAPI:
     def __init__(self):
